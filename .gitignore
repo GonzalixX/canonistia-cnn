@@ -1,0 +1,28 @@
+# Dataset de imágenes (propietario, no distribuible)
+dataset/
+
+# Pesos del modelo entrenado (~180 MB, no caben en git)
+models/
+*.pt
+*.pth
+*.ckpt
+
+# Logs de Weights & Biases
+wandb/
+
+# Artefactos de Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
