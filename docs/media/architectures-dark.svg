@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="672.70875pt" height="208.176859pt" viewBox="0 0 672.70875 208.176859" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-10T03:03:22.624219</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.176859 
+L 672.70875 208.176859 
+L 672.70875 0 
+L 0 0 
+z
+" style="fill: #0d1117"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 219.10875 167.976 
+L 665.50875 167.976 
+L 665.50875 7.2 
+L 219.10875 7.2 
+z
+" style="fill: #0d1117"/>
+   </g>
+   <g id="patch_3">
+    <path d="M -4571.525396 160.668 
+L 327.986799 160.668 
+L 327.986799 141.053455 
+L -4571.525396 141.053455 
+z
+" clip-path="url(#p9c3e5a9fd4)" style="fill: #8b949e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M -4571.525396 129.031636 
+L 529.411189 129.031636 
+L 529.411189 109.417091 
+L -4571.525396 109.417091 
+z
+" clip-path="url(#p9c3e5a9fd4)" style="fill: #8b949e"/>
+   </g>
+   <g id="patch_5">
+    <path d="M -4571.525396 97.395273 
+L 534.855091 97.395273 
+L 534.855091 77.780727 
+L -4571.525396 77.780727 
+z
+" clip-path="url(#p9c3e5a9fd4)" style="fill: #8b949e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M -4571.525396 65.758909 
+L 571.329238 65.758909 
+L 571.329238 46.144364 
+L -4571.525396 46.144364 
+z
+" clip-path="url(#p9c3e5a9fd4)" style="fill: #8b949e"/>
+   </g>
+   <g id="patch_7">
+    <path d="M -4571.525396 34.122545 
+L 593.104848 34.122545 
+L 593.104848 14.508 
+L -4571.525396 14.508 
+z
+" clip-path="url(#p9c3e5a9fd4)" style="fill: #7aa2f7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m44a923b5d3" d="M 0 0 
+L 0 3.5 
+" style="stroke: #8b949e; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m44a923b5d3" x="219.10875" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="219.10875" y="183.333422" transform="rotate(-0 219.10875 183.333422)">88</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="273.547774" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="273.547774" y="183.333422" transform="rotate(-0 273.547774 183.333422)">89</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="327.986799" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="327.986799" y="183.333422" transform="rotate(-0 327.986799 183.333422)">90</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="382.425823" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="382.425823" y="183.333422" transform="rotate(-0 382.425823 183.333422)">91</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="436.864848" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="436.864848" y="183.333422" transform="rotate(-0 436.864848 183.333422)">92</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="491.303872" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="491.303872" y="183.333422" transform="rotate(-0 491.303872 183.333422)">93</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="545.742896" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="545.742896" y="183.333422" transform="rotate(-0 545.742896 183.333422)">94</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="600.181921" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="600.181921" y="183.333422" transform="rotate(-0 600.181921 183.333422)">95</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m44a923b5d3" x="654.620945" y="167.976" style="fill: #8b949e; stroke: #8b949e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="654.620945" y="183.333422" transform="rotate(-0 654.620945 183.333422)">96</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; fill: #8b949e" x="442.30875" y="198.334281" transform="rotate(-0 442.30875 198.334281)">validation accuracy (15 classes)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10"/>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: end; fill: #c9d1d9" x="215.60875" y="155.039868" transform="rotate(-0 215.60875 155.039868)">ConvNeXt-tiny</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11"/>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: end; fill: #c9d1d9" x="215.60875" y="123.403504" transform="rotate(-0 215.60875 123.403504)">ResNet34 · LR 1e-5 from scratch</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12"/>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: end; fill: #c9d1d9" x="215.60875" y="91.767141" transform="rotate(-0 215.60875 91.767141)">ResNet34 · first run</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13"/>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: end; fill: #c9d1d9" x="215.60875" y="60.130777" transform="rotate(-0 215.60875 60.130777)">ResNet34 · fine-tuned again, lower LR</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14"/>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: end; fill: #c9d1d9" x="215.60875" y="28.494413" transform="rotate(-0 215.60875 28.494413)">ResNet50 · layer4 unfrozen</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 219.10875 167.976 
+L 665.50875 167.976 
+" style="fill: none; stroke: #30363d; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: start; fill: #c9d1d9" x="332.341921" y="153.458384" transform="rotate(-0 332.341921 153.458384)">90%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: start; fill: #c9d1d9" x="533.766311" y="121.82202" transform="rotate(-0 533.766311 121.82202)">93.70%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: start; fill: #c9d1d9" x="539.210213" y="90.185656" transform="rotate(-0 539.210213 90.185656)">93.80%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: start; fill: #c9d1d9" x="575.68436" y="58.549293" transform="rotate(-0 575.68436 58.549293)">94.47%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10px; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: start; fill: #c9d1d9" x="597.45997" y="26.912929" transform="rotate(-0 597.45997 26.912929)">94.87%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9c3e5a9fd4">
+   <rect x="219.10875" y="7.2" width="446.4" height="160.776"/>
+  </clipPath>
+ </defs>
+</svg>
